@@ -1,5 +1,5 @@
 `UML CLASS DIAGRAM`
 
-![UML][logo]
-[logo]: https://imgur.com/mmIaXnh
+![](https://i.imgur.com/mmIaXnh.gif)
+
 
