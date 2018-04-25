@@ -1,5 +1,7 @@
 # `UML CLASS DIAGRAM`
 
-![](https://i.imgur.com/mmIaXnh.gif)
+
+
+![UML](https://i.imgur.com/EyobEAn.png)
 
 
